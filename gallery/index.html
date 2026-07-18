@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Responsive Image Gallery</h1>
+
+<div class="buttons">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('nature')">Nature</button>
+    <button onclick="filterSelection('city')">City</button>
+</div>
+
+<div class="gallery">
+
+    <div class="image nature">
+        <img src="Alpine river at sunset glow.png" onclick="openLightbox(0)">
+    </div>
+
+    <div class="image city">
+        <img src=" City skyline at twilight over river.png" onclick="openLightbox(1)">
+    </div>
+
+    <div class="image nature">
+        <img src="Serene jungle waterfall with turquoise pool.png" onclick="openLightbox(2)">
+    </div>
+
+    <div class="image city">
+        <img src="Neon reflections in Times Square bustle .png" onclick="openLightbox(3)">
+    </div>
+
+    <div class="image nature">
+        <img src="istockphoto-517188688-612x612.jpg" onclick="openLightbox(4)">
+    </div>
+
+    <div class="image city">
+        <img src="Nighttime city skyline with reflections.png" onclick="openLightbox(5)">
+    </div>
+
+</div>
+
+<div id="lightbox">
+
+<span class="close" onclick="closeLightbox()">&times;</span>
+
+<button class="prev" onclick="changeImage(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button class="next" onclick="changeImage(1)">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
